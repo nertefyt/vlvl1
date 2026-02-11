@@ -48,30 +48,53 @@ function App() {
       setProducts(response.data)
     } catch (error) {
       console.error('Ошибка загрузки товаров:', error)
-      // Демо-данные для теста
       setProducts([
         {
           id: 1,
-          name: 'Одноразовая POD-система VAPORESSO XROS NANO',
-          price: 999,
+          name: 'condoms',
+          price: 666,
           image: '/images/product1.jpg',
-          description: 'Компактная pod-система с отличной передачей вкуса'
+          description: 'qwertyuioplkjhgfdsazxcvbnm'
         },
         {
           id: 2,
-          name: 'Жидкость SMOKY 50мл',
-          price: 450,
+          name: 'xros-xyecoc',
+          price: 666,
           image: '/images/product2.jpg',
-          description: 'Премиальная жидкость с насыщенным вкусом'
+          description: '12345678909521234567890'
         },
         {
           id: 3,
-          name: 'Испаритель VOOPOO PnP-VM1',
-          price: 250,
+          name: 'WAKA 200000',
+          price: 666,
           image: '/images/product3.jpg',
-          description: 'Сменный испаритель для устройств VOOPOO'
+          description: 'уариоычвсампригнекеуычвсампиро'
         }
       ])
+      // Демо-данные для теста
+//       setProducts([
+//         {
+//           id: 1,
+//           name: 'Одноразовая POD-система VAPORESSO XROS NANO',
+//           price: 999,
+//           image: '/images/product1.jpg',
+//           description: 'Компактная pod-система с отличной передачей вкуса'
+//         },
+//         {
+//           id: 2,
+//           name: 'Жидкость SMOKY 50мл',
+//           price: 450,
+//           image: '/images/product2.jpg',
+//           description: 'Премиальная жидкость с насыщенным вкусом'
+//         },
+//         {
+//           id: 3,
+//           name: 'Испаритель VOOPOO PnP-VM1',
+//           price: 250,
+//           image: '/images/product3.jpg',
+//           description: 'Сменный испаритель для устройств VOOPOO'
+//         }
+//       ])
     } finally {
       setLoading(false)
     }
